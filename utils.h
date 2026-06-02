@@ -6,5 +6,6 @@
 int getValidatedInt(const std::string& prompt);
 int getPositiveInt(const std::string& prompt);
 std::string getFilename(const std::string& prompt);
+bool getYesNoDecision(const std::string& prompt);
 
 #endif

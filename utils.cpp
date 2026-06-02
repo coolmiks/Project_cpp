@@ -33,3 +33,14 @@ std::string getFilename(const std::string& prompt) {
     }
     return name;
 }
+bool getYesNoDecision(const std::string& prompt) {
+    char choice;
+    while (true) {
+        std::cout << prompt;
+        std::cin >> choice;
+        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+        if (choice == 'T' || choice == 't') return true;
+        if (choice == 'N' || choice == 'n') return false;
+        std::cout << "[BLAD] Wpisz 'T' (Tak) lub 'N' (Nie)!\n";
+    }
+}
