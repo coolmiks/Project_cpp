@@ -80,19 +80,17 @@ bool manualInputAndSaveData(const std::string& filename, int size) {
     outFile.close();
     return true;
 }
-//wyswietlenie zawartości pliku
-void previewFileContent(const std::string& filename) {
+std::string getFileContentForPreview(const std::string& filename) {
     std::ifstream inFile(filename);
     if (!inFile) {
-        std::cout << "[BLAD] Plik '" << filename << "' nie istnieje. Nie ma czego wyswietlic.\n\n";
-        return;
+        return "[BLAD] Plik nie istnieje lub nie mozna go otworzyc.";
     }
 
-    std::cout << "\n--- PODGLAD PLIKU: " << filename << " ---\n";
+    std::string content = "";
     std::string line;
     while (std::getline(inFile, line)) {
-        std::cout << line << "\n";
+        content += line + "\n";
     }
-    std::cout << "------------------------------------\n\n";
     inFile.close();
+    return content;
 }
