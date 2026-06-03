@@ -7,7 +7,13 @@
 struct ProgramData {
     int* dynamicArray = nullptr;
     int arraySize = 0;
-    std::string userFile = "";
+    std::string userFile = "tablica.txt";
+
+    // Bufory potrzebne dla okienek GUI
+    char filenameBuffer[128] = "tablica.txt";
+    int lastResult = 0;
+    bool hasResult = false;
+    std::string filePreviewText = "";
 };
 
 void printArray(const int* array, int size);

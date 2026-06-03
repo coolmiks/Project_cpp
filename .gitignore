@@ -1,0 +1,11 @@
+# Ignoruj foldery budowania CMake (w tym pobranego SFML i ImGui)
+cmake-build-*/
+build/
+out/
+
+# Ignoruj pliki ustawień CLiona
+.idea/
+
+# Ignoruj pliki wykonywalne Windowsa
+*.exe
+*.dll
